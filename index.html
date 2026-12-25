@@ -4,58 +4,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#080604">
     <title>รักที่สุด AumAim</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <main class="scene">
+        <div class="gold-light"></div>
 
-        <div class="background-glow glow-one"></div>
-        <div class="background-glow glow-two"></div>
-
-        <header class="header">
+        <header>
             <div class="eyebrow">A LITTLE GARDEN FOR YOU</div>
-
-            <h1>ช่อดอกทิวลิป</h1>
-
-            <p>ดอกไม้ช่อนี้มอบให้คนพิเศษ</p>
+            <h1>TO MY SPECIAL PERSON</h1>
+            <p>Drag to rotate the bouquet</p>
         </header>
 
-        <section class="flower-container">
-
-            <canvas id="garden"></canvas>
-
-            <div class="rotate-hint">
-                ✦ ลากเมาส์เพื่อหมุนช่อดอกไม้ ✦
-            </div>
-
+        <section id="flower-stage">
+            <div id="loading">กำลังสร้างช่อดอกไม้...</div>
+            <div id="three-container"></div>
+            <div class="hint">✦ DRAG TO ROTATE 360° ✦</div>
         </section>
 
-        <footer class="footer">
-
+        <footer>
             <div class="heart">♥</div>
-
-            <div class="love-text">
-                รักที่สุด
-            </div>
-
-            <div class="name">
-                AumAim
-            </div>
-
-            <div class="footer-caption">
-                WITH LOVE, ALWAYS
-            </div>
-
+            <div class="love-text">รักที่สุด</div>
+            <div class="name">AumAim</div>
+            <div class="footer-caption">WITH LOVE, ALWAYS</div>
         </footer>
-
     </main>
 
-    <script src="script.js"></script>
-
+    <script type="module" src="script.js"></script>
 </body>
 </html>

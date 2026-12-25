@@ -1,0 +1,172 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow: hidden;
+    color: #fff4f3;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #292035 0%,
+            #12111d 50%,
+            #07080e 100%
+        );
+    font-family: Georgia, "Noto Serif Thai", serif;
+}
+
+.scene {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 18px 24px;
+    isolation: isolate;
+}
+
+.background-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(65px);
+    opacity: 0.25;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.glow-one {
+    width: 280px;
+    height: 280px;
+    background: #bd527e;
+    top: 20%;
+    left: 5%;
+}
+
+.glow-two {
+    width: 300px;
+    height: 300px;
+    background: #514c9b;
+    right: 5%;
+    bottom: 10%;
+}
+
+.header {
+    text-align: center;
+    z-index: 1;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.38em;
+    color: #d5a9b9;
+}
+
+.header h1 {
+    font-size: clamp(25px, 5vw, 39px);
+    font-weight: 400;
+    margin: 12px 0 7px;
+    letter-spacing: 0.08em;
+}
+
+.header p {
+    color: #c5b8c4;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.flower-container {
+    width: min(94vw, 660px);
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#garden {
+    width: 100%;
+    height: 100%;
+    max-height: 68vh;
+    display: block;
+    touch-action: none;
+    cursor: grab;
+}
+
+#garden:active {
+    cursor: grabbing;
+}
+
+.rotate-hint {
+    position: absolute;
+    bottom: 5px;
+    color: #c5a9bb;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+.footer {
+    text-align: center;
+    padding-top: 12px;
+    z-index: 1;
+}
+
+.heart {
+    color: #ef8da9;
+    font-size: 22px;
+    text-shadow: 0 0 18px #f06c9c;
+}
+
+.love-text {
+    font-size: clamp(28px, 6vw, 43px);
+    letter-spacing: 0.14em;
+    margin-top: 5px;
+    color: #ffe8ec;
+    text-shadow: 0 0 22px #d66d9c55;
+}
+
+.name {
+    font-size: clamp(19px, 4vw, 25px);
+    letter-spacing: 0.24em;
+    color: #e9a9bd;
+    margin-top: 5px;
+}
+
+.footer-caption {
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 0.42em;
+    color: #d5a9b9;
+}
+
+@media (max-height: 650px) {
+    .scene {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    #garden {
+        max-height: 60vh;
+    }
+
+    .footer {
+        padding-top: 2px;
+    }
+}

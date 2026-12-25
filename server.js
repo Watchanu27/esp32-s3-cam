@@ -3,19 +3,21 @@ const express = require("express");
 const path = require("path");
 
 const app = express();
-
-// Render จะกำหนด PORT ให้อัตโนมัติ
 const PORT = process.env.PORT || 3000;
 
-// เปิดโฟลเดอร์ public ให้เป็นหน้าเว็บไซต์
-app.use(express.static(path.join(__dirname, "public")));
+// ให้ Express อ่านไฟล์ทั้งหมดจากโฟลเดอร์หลัก
+app.use(express.static(__dirname));
 
-// ตรวจสอบสถานะเซิร์ฟเวอร์
-app.get("/health", (req, res) => {
-    res.status(200).send("Server is running!");
+// เปิดหน้าเว็บไซต์
+app.get("/", (req, res) => {
+    res.sendFile(path.join(__dirname, "index.html"));
 });
 
-// เริ่ม Web Server
+// ตรวจสอบเซิร์ฟเวอร์
+app.get("/health", (req, res) => {
+    res.send("Server is running!");
+});
+
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on port ${PORT}`);
 });
